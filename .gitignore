@@ -1,0 +1,25 @@
+# Gradle files
+.gradle
+.gradle/
+build/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Node (if using any build tools)
+node_modules/
+npm-debug.log
+
+# Environment files
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
